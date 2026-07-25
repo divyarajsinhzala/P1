@@ -1,0 +1,14 @@
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\bin\Debug\net10.0\P1.exe
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\bin\Debug\net10.0\P1.deps.json
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\bin\Debug\net10.0\P1.runtimeconfig.json
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\bin\Debug\net10.0\P1.dll
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\bin\Debug\net10.0\P1.pdb
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.AssemblyInfoInputs.cache
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.AssemblyInfo.cs
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.csproj.CoreCompileInputs.cache
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.dll
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\refint\P1.dll
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.pdb
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\P1.genruntimeconfig.cache
+C:\Users\divya\OneDrive\Desktop\COLLEGE LAB\.net\P1\obj\Debug\net10.0\ref\P1.dll
